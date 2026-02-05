@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pagemain\\pagelogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pagemain\\pagelogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pagemain\\pagelogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pagemain\\pagelogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pageadmin\\pageadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pageadmin\\pageadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pageadmin\\pageadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pageadmin\\pageadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pagestudent\\pageaccountstudent.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pagestudent\\pageaccountstudent.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pagestudent\\pageaccountstudent.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pagestudent\\pageaccountstudent.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pagemain\\pagecreateacc.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pagemain\\pagecreateacc.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\pagemain\\pagecreateacc.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\pagemain\\pagecreateacc.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|c:\\users\\\u0440\u043E\u0431\u043E\u0442\\desktop\\\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\\pz22\\pz22\\applicationdata\\appconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361A03FF-3A49-4923-8FF4-B9DB6A1BAED2}|PZ22\\PZ22.csproj|solutionrelative:pz22\\applicationdata\\appconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PageAdmin.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageAdmin\\PageAdmin.xaml",
+              "RelativeDocumentMoniker": "PZ22\\PageAdmin\\PageAdmin.xaml",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageAdmin\\PageAdmin.xaml",
+              "RelativeToolTip": "PZ22\\PageAdmin\\PageAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T18:50:02.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PageLogin.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageLogin.xaml",
+              "RelativeDocumentMoniker": "PZ22\\PageMain\\PageLogin.xaml",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageLogin.xaml",
+              "RelativeToolTip": "PZ22\\PageMain\\PageLogin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T17:53:34.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PageLogin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageLogin.xaml.cs",
+              "RelativeDocumentMoniker": "PZ22\\PageMain\\PageLogin.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageLogin.xaml.cs",
+              "RelativeToolTip": "PZ22\\PageMain\\PageLogin.xaml.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwCEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:50:43.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PageAdmin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageAdmin\\PageAdmin.xaml.cs",
+              "RelativeDocumentMoniker": "PZ22\\PageAdmin\\PageAdmin.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageAdmin\\PageAdmin.xaml.cs",
+              "RelativeToolTip": "PZ22\\PageAdmin\\PageAdmin.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:49:13.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PageAccountStudent.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageStudent\\PageAccountStudent.xaml",
+              "RelativeDocumentMoniker": "PZ22\\PageStudent\\PageAccountStudent.xaml",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageStudent\\PageAccountStudent.xaml",
+              "RelativeToolTip": "PZ22\\PageStudent\\PageAccountStudent.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T17:54:10.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PageAccountStudent.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageStudent\\PageAccountStudent.xaml.cs",
+              "RelativeDocumentMoniker": "PZ22\\PageStudent\\PageAccountStudent.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageStudent\\PageAccountStudent.xaml.cs",
+              "RelativeToolTip": "PZ22\\PageStudent\\PageAccountStudent.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:57:19.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PageCreateAcc.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageCreateAcc.xaml",
+              "RelativeDocumentMoniker": "PZ22\\PageMain\\PageCreateAcc.xaml",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageCreateAcc.xaml",
+              "RelativeToolTip": "PZ22\\PageMain\\PageCreateAcc.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T17:53:52.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PZ22\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PZ22\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:47:58.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PZ22\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\MainWindow.xaml",
+              "RelativeToolTip": "PZ22\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T17:52:34.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\App.xaml",
+              "RelativeDocumentMoniker": "PZ22\\App.xaml",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\App.xaml",
+              "RelativeToolTip": "PZ22\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T18:47:29.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PageCreateAcc.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageCreateAcc.xaml.cs",
+              "RelativeDocumentMoniker": "PZ22\\PageMain\\PageCreateAcc.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\PageMain\\PageCreateAcc.xaml.cs",
+              "RelativeToolTip": "PZ22\\PageMain\\PageCreateAcc.xaml.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:56:37.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppConnect.cs",
+              "DocumentMoniker": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\ApplicationData\\AppConnect.cs",
+              "RelativeDocumentMoniker": "PZ22\\ApplicationData\\AppConnect.cs",
+              "ToolTip": "C:\\Users\\\u0420\u043E\u0431\u043E\u0442\\Desktop\\\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0435 \u041F\u0438\u0442\u0430\u043D\u0438\u0435\\PZ22\\PZ22\\ApplicationData\\AppConnect.cs",
+              "RelativeToolTip": "PZ22\\ApplicationData\\AppConnect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:58:55.483Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

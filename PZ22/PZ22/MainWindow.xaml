@@ -1,0 +1,39 @@
+﻿<Window x:Class="PZ22.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PZ22"
+        mc:Ignorable="d"
+        Title="Приложение для академии" 
+        Height="350" 
+        Width="800">
+
+    <Grid>
+        <!-- ТОЧНО по ИК: Две строки 100* и 350* -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100*"/>
+            <RowDefinition Height="350*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Верхняя строка: StackPanel горизонтально БЕЛЫЙ ФОН -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Background="White">
+            <!-- Картинка слева - путь /Resources/logo.jpg -->
+            <Image Source="/Resources/logo.jpg" 
+                   Width="80" 
+                   Height="80" 
+                   Margin="20,0,0,0"
+                   VerticalAlignment="Center"/>
+
+            <!-- Текст (стиль Title) ЧЕРНЫЙ ТЕКСТ -->
+            <TextBlock x:Name="txtPageTitle"
+                       Text="Приложение для академии" 
+                       Style="{StaticResource Title}"/>
+        </StackPanel>
+
+        <!-- Нижняя строка: Frame -->
+        <Frame Grid.Row="1" 
+               x:Name="FrmMain" 
+               NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
